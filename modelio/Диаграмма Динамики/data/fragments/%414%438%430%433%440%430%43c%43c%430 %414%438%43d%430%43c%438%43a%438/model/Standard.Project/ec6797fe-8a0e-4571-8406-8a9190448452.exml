@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Диаграмма Динамики" version="4">
+  <OBJECT>
+    <ID name="Диаграмма Динамики" mc="Standard.Project" uid="ec6797fe-8a0e-4571-8406-8a9190448452"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[Диаграмма Динамики]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="диаграмма динамики" mc="Standard.Package" uid="b844b93c-b424-400e-8e38-d0af13f31c7d"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="Диаграмма Динамики" mc="Infrastructure.DiagramSet" uid="50e4d26b-9779-4220-b9af-df1798e003f2"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

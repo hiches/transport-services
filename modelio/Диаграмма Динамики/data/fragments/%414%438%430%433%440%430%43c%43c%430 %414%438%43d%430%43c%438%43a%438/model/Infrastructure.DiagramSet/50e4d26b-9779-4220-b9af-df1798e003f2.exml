@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Диаграмма Динамики" version="4">
+  <OBJECT>
+    <ID name="Диаграмма Динамики" mc="Infrastructure.DiagramSet" uid="50e4d26b-9779-4220-b9af-df1798e003f2"/>
+    <PID name="Диаграмма Динамики" mc="Standard.Project" uid="ec6797fe-8a0e-4571-8406-8a9190448452"/>
+    <ATTRIBUTES>
+      <ATT name="Name"><![CDATA[Диаграмма Динамики]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

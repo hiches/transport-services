@@ -1,0 +1,2 @@
+cd /d "C:\Users\ilacu\Desktop\осрмт\1.6"
+ javaw -Xms32m -cp * com.osrmt.appclient.reqmanager.RequirementManagerController

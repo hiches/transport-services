@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="диаграмма динамики" version="4">
+  <OBJECT>
+    <ID name="диаграмма динамики" mc="Standard.Package" uid="b844b93c-b424-400e-8e38-d0af13f31c7d"/>
+    <PID name="Диаграмма Динамики" mc="Standard.Project" uid="ec6797fe-8a0e-4571-8406-8a9190448452"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[диаграмма динамики]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="Interaction" mc="Standard.Interaction" uid="929bd3e5-e3fb-4778-924a-df196eab1450"/>
+        <COMPID name="Interaction1" mc="Standard.Interaction" uid="d86aa277-ac2c-4191-b798-0a7ad1c27b6a"/>
+        <COMPID name="Interaction2" mc="Standard.Interaction" uid="403636cc-0ac9-4d02-9695-04628f97fa8f"/>
+        <COMPID name="Interaction3" mc="Standard.Interaction" uid="40610025-b7a2-43f8-8506-be956cb3f88a"/>
+      </COMP>
+      <COMP relation="OwnedInformationFlow">
+        <OBJECT>
+          <ID name="ПринятьЗаявку" mc="Standard.InformationFlow" uid="ec99b585-deee-418c-98cd-b683955ffb75"/>
+          <ATTRIBUTES>
+            <ATT name="Name"><![CDATA[ПринятьЗаявку]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="InformationSource">
+              <REFOBJ>
+                <ID name="Заказчик" mc="Standard.Lifeline" uid="df55d681-e093-41fb-b6cc-fe673808f2e7"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="InformationTarget">
+              <REFOBJ>
+                <ID name="Менеджер по работе с клиентами" mc="Standard.Lifeline" uid="d3e79a55-08be-4fc8-958f-7d3801957ff3"/>
+              </REFOBJ>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

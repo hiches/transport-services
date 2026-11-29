@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Транспортные услуги" version="4">
+  <OBJECT>
+    <ID name="Транспортные услуги" mc="Standard.Project" uid="2dd9a3c4-0c72-4df7-ad73-2062c7f61327"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[Транспортные услуги]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="транспортные услуги" mc="Standard.Package" uid="b91f65cf-6a04-40d0-afd4-f63eddcef95e"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="Транспортные услуги" mc="Infrastructure.DiagramSet" uid="62f58d3e-dc2e-406f-a770-cbad22adbd62"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
